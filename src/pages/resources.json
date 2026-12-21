@@ -43,6 +43,13 @@
 		"link": "https://www.piskelapp.com/"
 	  },
 	  {
+		"name": "SpriteSheet.dev",
+		"price": "Free",
+		"opensource": "No",
+		"description": "Pack PNG frames or a GIF into one sprite sheet (TexturePacker JSON, Aseprite JSON or Sparrow XML), or cut a sheet back into frames, right in the browser",
+		"link": "https://spritesheet.dev/"
+	  },
+	  {
 		"name": "Spriter",
 		"price": "$59.99",
 		"opensource": "No",
